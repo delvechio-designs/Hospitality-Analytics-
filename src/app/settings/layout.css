@@ -1,0 +1,17 @@
+.dark-sidebar1 {
+    width: 100%;
+    background-color: var(--hot-main-color) !important;
+}
+
+.curveBg {
+    background-color: var(--bgColor-header) !important;
+}
+
+@media (max-width: 767px) {
+    .main-content {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+   
+}

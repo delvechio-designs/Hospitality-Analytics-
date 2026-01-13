@@ -1,0 +1,260 @@
+ /* @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap');  */
+ /* @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@100;200;300;400;500;600;700&display=swap'); */
+ @font-face {
+    font-family: 'JinniRope';
+    src: url('../../public/font/vertopal.com_JinniRope-Regular.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+  }
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import '@wojtekmaj/react-daterange-picker/dist/DateRangePicker.css';
+@import 'react-calendar/dist/Calendar.css';
+@import './darkmode.css';
+
+body{
+    margin: 0px;
+}
+
+:root{
+    --primary-color:#2d6bcf;
+    --secondary-color:#2d6bcf;
+}
+
+button{
+    text-transform: none !important;
+}
+
+.f-small{
+    font-size: small !important;
+}
+
+.bg-gredient{
+    background: radial-gradient(rgb(210,241,223),rgb(211,215,250),rgb(186,216,244)) 0% 0%/400% 400%;
+}
+
+.bg-primary-n{
+    background-color: var(--primary-color) !important;
+}
+
+.bg-gredient:before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    opacity: .3;
+    background: radial-gradient(rgb(210,241,223),rgb(211,215,250),rgb(186,216,244)) 0% 0%/400% 400%;
+    animation: 15s ease 0s infinite normal none running _ngcontent-ng-c1281862737_gradient;
+    z-index: -1;
+}
+
+.font-primary{
+    color: var(--primary-color) !important;
+}
+
+.stick-top{
+    top:0px;
+    position:sticky;
+    background-color: white;
+    z-index: 1;
+}
+
+.font-p-small {
+    font-size: 14px;
+}
+
+.font-p-medium {
+    font-size: 16px;
+}
+
+.font-p-large {
+    font-size: 18px;
+}
+
+.custom-tooltip {
+    background: #EDE9E7!important;
+    color: #2B3E50!important;
+    padding: 5px 10px!important;
+    border-radius: 5px!important;
+  }
+  .tooltip-label {
+    font-weight: bold!important;
+  }
+
+.font-head-small {
+    font-size: 24px;
+}
+
+.font-head-large {
+    font-size: 32px;
+}
+
+.font-sub-head-small {
+    font-size: 18px;
+}
+.f-p-20{
+    font-size: 20px;
+}
+.font-sub-head-large {
+    font-size: 24px;
+}
+
+.f-p-28{
+    font-size: 28px;
+}
+
+.text-red{
+    color: #c43518!important;
+}
+.button-light-color{
+    color: #9499A1 !important;
+}
+.footnote-small {
+    font-size: 11px;
+}
+.font-button{
+    font-size: 12px;
+}
+.footnote-large {
+    font-size: 14px;
+}
+
+.button-gray{
+    background-color: #E9ECEF;
+    border: 2px solid #C4C7CA;
+}
+
+.stick-bottom{
+    bottom:0px;
+    position:sticky;
+    background-color: white;
+    z-index: 1;
+}
+
+.button-shadow{
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.25);
+    font-weight: 600;
+}
+
+.salmon-border-color{
+    border: 2px solid #F2A394;
+}
+
+.MuiTablePagination-root p{
+    margin: 0px;
+}
+
+button.MuiButton-colorInherit{
+    background-color: transparent;
+}
+
+.menuButton{
+    backdrop-filter: brightness(0.8);
+    max-width: 40px !important;
+    min-width: 40px !important;
+    font-weight: bold !important;
+    color: #ffffff !important;
+}
+
+.subcriptionCard {
+    min-width: 350px;
+    width: 40vw;
+}
+
+.react-daterange-picker__wrapper {
+    background: rgba(0, 0, 0, 0.06);
+    border: 0px !important;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    display: flex;
+    flex-grow: 1;
+    flex-shrink: 0;
+    align-items: center;
+    height: 56px;
+    border-bottom: 1px solid gray !important;
+}
+.react-daterange-picker__inputGroup__input{
+    background-color: unset !important;
+    outline: none !important;
+}
+.react-daterange-picker__calendar{
+    z-index: 999 !important;
+    font-family: 'Monrope', sans-serif;
+    /* font-family: "Poppins", sans-serif; */
+}
+.react-calendar *{
+    font-family: 'Monrope', sans-serif;
+    /* font-family: "Poppins", sans-serif !important; */
+}
+.react-calendar__tile--now:not(.react-calendar__tile--active,.react-calendar__tile--hasActive){
+    background-color: unset;
+    color: var(--primary-color) !important;
+}
+.react-calendar__tile--active,.react-calendar__tile--hasActive{
+    background-color: var(--primary-color) !important;
+    color:#ffffff !important;
+}
+.react-daterange-picker__button:enabled:hover .react-daterange-picker__button__icon, .react-daterange-picker__button:enabled:focus .react-daterange-picker__button__icon{
+    stroke: var(--primary-color) !important;
+}
+.react-calendar__month-view__days__day--weekend{
+    color:unset !important;
+}
+.line-broken-tooltip{
+    white-space: pre-line;
+}
+
+@media (max-width: 767px) {
+    .font-p-large{
+        font-size: 16px;
+    }
+    .font-p-medium{
+        font-size: 14px;
+    }
+    .font-p-small{
+        font-size: 12px !important;
+    }
+    .font-sub-head-large{
+        font-size: 18px;
+    }
+    .font-sub-head-small{
+        font-size: 16px;
+    }
+    .font-head-large{
+        font-size: 24px;
+    }
+    .font-head-small{
+        font-size: 20px;
+    }
+    .footnote-large{
+        font-size: 12px;
+    }
+    .footnote-small{
+        font-size: 10px;
+    }
+}
+
+/* Scrollbar Styles
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 100px;
+  border: 3px solid #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* For Firefox */
+/* * {
+  scrollbar-width: thin;
+  scrollbar-color: #888 #f1f1f1;
+} */

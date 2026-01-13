@@ -1,0 +1,313 @@
+/* --- General CSS --- */
+.dialog-bg-color {
+    #alert-dialog-description .custom-bg-gray-200 {
+        background-color: #E2E8F0 !important;
+    }
+
+    #alert-dialog-description .custom-bg-green-200 {
+        background-color: #C6F6D5 !important;
+    }
+}
+
+.dark-sidebar1 {
+    background-color: var(--hot-main-color);
+}
+
+.dark-card {
+    background-color: var(--background-color);
+}
+
+.dark-card-blue {
+    background-color: var(--dark-card-blue);
+}
+
+.blue-card-text {
+    color: var(--blue-card-text);
+}
+
+.secondary-green-color {
+    color: var(--secondary-green-color);
+}
+
+
+
+.text-color {
+    color: var(--text-color) !important;
+}
+
+.sub-title-color {
+    color: #2E746E !important
+}
+
+.button-border-radius {
+    border-radius: 11.746px;
+}
+
+.graph-label-color {
+    color: #B1B1B1;
+    font-size: 10.427px;
+    font-style: normal;
+    font-weight: 400;
+    color: #2B3E50 !important;
+}
+
+.graph-icon-color {
+    color: #A4ACB5
+}
+
+.dashboard-card-title {
+    font-size: 13.122px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 15.747px;
+    text-transform: capitalize;
+}
+
+.container {
+    font-family: "Manrope", sans-serif;
+}
+
+.desktop-blue {
+    background-color: #2B3E50;
+}
+
+.text-blue-card {
+    color: #ffffff !important;
+}
+
+.desktop-padding {
+    padding-left: 24px;
+    padding-right: 24px;
+    gap: 24px;
+}
+
+
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    /* For smoother mobile scrolling */
+}
+
+/* --- MUI --- */
+button.MuiButtonBase-root.MuiPaginationItem-root.MuiPaginationItem-sizeMedium.MuiPaginationItem-text.MuiPaginationItem-circular.MuiPaginationItem-page.css-1d7efbs-MuiButtonBase-root-MuiPaginationItem-root {
+    color: var(--text-color) !important;
+}
+
+button.MuiButtonBase-root.MuiPaginationItem-root.MuiPaginationItem-sizeMedium.MuiPaginationItem-text.MuiPaginationItem-circular.MuiPaginationItem-page.css-1d7efbs-MuiButtonBase-root-MuiPaginationItem-root.Mui-selected {
+    background-color: var(--secondary-background-color) !important;
+    color: var(--text-color) !important;
+}
+
+button.MuiButtonBase-root.Mui-disabled.MuiPaginationItem-root.MuiPaginationItem-sizeMedium.MuiPaginationItem-text.MuiPaginationItem-circular.Mui-disabled.MuiPaginationItem-previousNext.css-1d7efbs-MuiButtonBase-root-MuiPaginationItem-root {
+    color: var(--text-color) !important;
+}
+
+button.MuiButtonBase-root.MuiPaginationItem-root.MuiPaginationItem-sizeMedium.MuiPaginationItem-text.MuiPaginationItem-circular.MuiPaginationItem-previousNext.css-1d7efbs-MuiButtonBase-root-MuiPaginationItem-root {
+    color: var(--text-color) !important;
+}
+
+.MuiPaginationItem-root.MuiPaginationItem-sizeMedium.MuiPaginationItem-text.MuiPaginationItem-circular.MuiPaginationItem-ellipsis.css-11wu383-MuiPaginationItem-root {
+    color: var(--text-color) !important;
+}
+
+/* --- Apex Charts --- */
+.apexcharts-legend-series span {
+    color: white;
+}
+
+.apexcharts-tooltip.apexcharts-theme-light {
+    color: var(--text-color) !important;
+    background-color: var(--mobile-card-blue) !important;
+}
+
+.apexcharts-tooltip-text {
+    color: var(--text-color) !important;
+}
+
+.apexcharts-tooltip-text-y-label {
+    color: var(--text-color) !important;
+}
+
+.apexcharts-tooltip-text-y-value {
+    color: var(--text-color) !important;
+}
+
+.apexcharts-xaxistooltip.apexcharts-xaxistooltip-bottom.apexcharts-theme-light {
+    color: var(--text-color) !important;
+}
+
+.apexcharts-xaxistooltip.apexcharts-xaxistooltip-bottom.apexcharts-theme-dark {
+    color: var(--text-color) !important;
+}
+
+.apexcharts-tooltip.apexcharts-theme-light .apexcharts-tooltip-title {
+    background-color: #2B3E50 !important;
+}
+
+.apexcharts-xaxistooltip.apexcharts-xaxistooltip-bottom.apexcharts-theme-light {
+    background-color: var(--mobile-card-blue) !important;
+}
+
+.apexcharts-xaxistooltip-text {
+    color: var(--text-color) !important;
+}
+
+.apexcharts-text .apexcharts-yaxis-label {
+    fill: var(--text-color) !important;
+}
+
+
+
+
+
+/* pieChart */
+
+.apexcharts-legend {
+    display: flex !important;
+    justify-content: space-between !important;
+}
+
+.apx-legend-position-bottom {
+    width: 100% !important;
+    padding: 0 !important;
+}
+
+.apexcharts-legend-series[rel="1"] {
+    width: 54.5% !important;
+}
+
+.apexcharts-legend-series {
+    margin: 0 !important;
+}
+
+
+/*pieChart Percantage */
+
+.apexcharts-legend-text[rel="4"]>div>span:nth-child(2) {
+    margin-left: 12px;
+}
+
+.apexcharts-legend-text[rel="3"]>div>span:nth-child(2) {
+    margin-left: 36px;
+}
+
+/*pieChart Label */
+
+.apexcharts-legend-series[rel="3"] {
+    /* margin: 2px 5px; */
+    padding-top: 10px;
+}
+
+.apexcharts-legend-series[rel="4"] {
+    /* margin: 2px -1px !important; */
+    padding-top: 10px;
+}
+
+/* --- Media Queries --- */
+@media (max-width: 767px) {
+    .mobile-display-none {
+        display: none !important;
+    }
+
+    .text-blue-card {
+        color: #2B3E50 !important;
+    }
+
+    .mobile-scroll {
+        max-height: 400px;
+        /* Adjust this height as needed */
+        overflow-y: hidden;
+    }
+
+    .desktop-padding {
+        padding-left: 0px !important;
+        padding-right: 0px !important;
+        gap: 12px !important;
+    }
+
+    .desktop-padding-2 {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+        gap: 12px !important;
+    }
+
+    .mobile-opps {
+        font-size: 10px !important;
+        margin-top: 4px;
+    }
+
+    .mobile-align {
+        align-items: center;
+        width: 100% !important;
+    }
+
+    .desktop-blue {
+        background-color: transparent;
+    }
+
+    .mobile-space {
+        width: auto !important;
+    }
+
+    .background-color {
+        background-color: #ffffff !important;
+    }
+
+    .background-color-blue {
+        background-color: #2B3E50 !important;
+    }
+
+    .text-color {
+        color: var(--alternate-text-color) !important;
+    }
+
+    .text-color-blue {
+        color: #2B3E50 !important;
+    }
+
+    .flex-mobile-row {
+        flex-direction: row;
+    }
+
+    .mobile-dots {
+        display: none;
+    }
+
+    .mobile-dashboard {
+        border-top-left-radius: 50px !important;
+
+    }
+
+    .mobile-pad {
+        padding-left: 0px !important;
+        padding-right: 0px !important;
+    }
+
+    .table-responsive table {
+        font-size: 12px;
+        /* Smaller font size on mobile */
+    }
+
+    .table-responsive td,
+    .table-responsive th {
+        padding: 10px 30px !important;
+        /* More vertical padding, more horizontal on mobile */
+    }
+
+    .apexcharts-legend {
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        flex-direction: column !important;
+    }
+
+    .mobile-card-blue {
+        background-color: var(--mobile-card-blue);
+        color: var(--text-color);
+    }
+
+    .mobile-blue-card-text {
+        color: var(--blue-card-text-mobile);
+    }
+
+}

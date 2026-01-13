@@ -1,0 +1,28 @@
+.desktop-padding-2{
+    padding-left: 36px;
+    padding-right: 36px;
+    gap: 24px;
+}
+.module-width{
+    width: 28%;
+}
+@media (max-width: 767px) {
+    .mobile-dashboard{
+        border-top-left-radius: 50px!important;
+        padding-bottom: 6em!important;
+    }
+    .desktop-padding-2{
+        padding-left: 11px!important;
+        padding-right: 11px!important;
+        gap: 12px!important;
+    }
+    .module-width{
+        width: 100%;
+    }
+    .footer-padding{
+        padding-bottom: 4.5em!important;
+    }
+      }
+    
+
+  

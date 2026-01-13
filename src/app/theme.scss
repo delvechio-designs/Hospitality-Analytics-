@@ -1,0 +1,274 @@
+:root {
+    --background-color: #FFFFFF;
+    --secondary-background-color: #F5F5F5;
+    --dark-card-blue: #2B3E50;
+    --mobile-card-blue: #FFFFFF;
+    --text-color: #2C3E50;
+    --blue-card-text: #ffffff;
+    --blue-card-text-mobile: #2C3E50;
+    --secondary-text: #737373;
+    --highlight-color: #333333;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --secondary-button-color: #007BFF;
+    --alternate-text-color: #FFFFFF;
+    --button-text-color: #2C3E50;
+    --primary-color: #FD6050;
+    --secondary-color: #6C757D;
+    --special-color: #FFC107;
+    --vip-color: #28A745;
+    --hot-main-color: #fff;
+    --bgColor-header: #EDE9E7;
+    --settingBGColor: #fff;
+    --sidebarSetting: #F4F4F4;
+    --cardColor: #FFFFFF;
+    --payment-card: #FFFFFF;
+    --tooltip-color: #ffffff;
+    --svg-fill-color: #2C3E50;
+    --hover-bg-color: #F5F5F5;
+    --hover-active-color: #E7EEED;
+    --green-color: #2E746E;
+    --secondary-green-color: #2E746E;
+    --icon-bg-color: transparent;
+    --track-color: #DBDADA;
+    --graph-color: #2E746E;
+    --graph-color-salmon: #2B3E50;
+    --bookings: #2B3E50;
+    --modal-input-bg: #FFFFFF;
+    --pill-color-location: #B5D7D1;
+    --pill-color-location-text: #2E746E;
+    --search-icon: #2B3E50;
+    --tooltip-color: #2C3E50;
+    --voice-card-bg: #F9F9F9;
+    --assistance-bg: #DEE2E6;
+    --profile-bg: #e9e9e9;
+    --checked-color: #2B3E50;
+    --integration-bg: #FFFFFF;
+    --star-color: #2B3E50;
+    --caller-type-graph-new: #2B3E50;
+    --caller-type-graph-return: #2E746E;
+    --color-alt: #2B3E50;
+}
+
+.dark-theme {
+    --background-color: #25292D;
+    --dark-card-blue: #2B3E50;
+    --secondary-green-color: #777777;
+    --payment-card: #000000;
+    --mobile-card-blue: #25292D;
+    --secondary-background-color: #000000;
+    --text-color: #FFFFFF;
+    --blue-card-text: #FFFFFF;
+    --blue-card-text-mobile: #FFFFFF;
+    --graph-color: #B5D7D1;
+    --secondary-text: #FFFFFF;
+    --highlight-color: #F9FAFA;
+    --green-color: #FFFFFF;
+    --shadow-color: rgba(0, 0, 0, 0.85);
+    --alternate-text-color: #FFFFFF;
+    --secondary-button-color: #2E746E;
+    --primary-color: #FD6050;
+    --button-text-color: #2C3E50;
+    --secondary-color: #CDCDCD;
+    --special-color: #FE8630;
+    --vip-color: #4CB32B;
+    --hot-main-color: #000;
+    --bgColor-header: #1B1B1B;
+    --settingBGColor: #000;
+    --sidebarSetting: #000;
+    --cardColor: #25292D;
+    --svg-fill-color: #FFFFFF;
+    --tooltip-color: #2B3E50;
+    --hover-bg-color: #555555;
+    --hover-active-color: #555555;
+    --icon-bg-color: #FFFFFF;
+    --track-color: #171717;
+    --graph-color-salmon: #FF9F9F;
+    --bookings: #FFFFFF;
+    --modal-input-bg: #25292D;
+    --pill-color-location: #2E746E;
+    --pill-color-location-text: #B5D7D1;
+    --search-icon: #FFFFFF;
+    --tooltip-color: #B5D7D1;
+    --voice-card-bg: #131416;
+    --assistance-bg: #383838;
+    --profile-bg: #131416;
+    --checked-color: #ffb2a4;
+    --integration-bg: #131416;
+    --star-color: #B5D7D1;
+    --caller-type-graph-new: #FFB2A4;
+    --caller-type-graph-return: #B5D7D1;
+    --color-alt: #FFFFFF;
+}
+
+
+.bookings {
+    background-color: var(--bookings);
+}
+
+.profile-bg {
+    background-color: var(--profile-bg);
+}
+
+.integration-bg {
+    background-color: var(--integration-bg);
+}
+
+::-webkit-scrollbar {
+    width: 7.5px;
+    border: none;
+    border-radius: 10px;
+}
+
+
+::-webkit-scrollbar-track {
+    background: var(--track-color);
+    padding: 2px;
+    border-radius: 10px;
+    border: none;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #737373;
+    border-radius: 10px;
+    border: none;
+}
+
+::-webkit-scrollbar:horizontal {
+    height: 10px;
+}
+
+.contentScroll::-webkit-scrollbar {
+    width: 7.5px;
+    border: none;
+    position: relative;
+    right: 10px;
+}
+
+.search-icon {
+    stroke: var(--search-icon);
+}
+
+.search-icon-svg {
+    stroke: var(--search-icon);
+}
+
+.contentScroll::-webkit-scrollbar-track {
+    background-color: var(--track-color) !important;
+    border: none;
+    position: relative;
+    right: 10px;
+    width: 5px;
+}
+
+.textThemeColor {
+    color: var(--text-color);
+}
+
+.cardColor {
+    background-color: var(--cardColor);
+}
+
+.dark-theme {
+    --background-color: #25292D;
+    --secondary-background-color: #000000;
+    --text-color: #FFFFFF; // Changed from empty value
+    // ... other variables ...
+}
+
+.dark-theme-blue {
+    background-color: var(--dark-card-blue);
+}
+
+.blue-card-text {
+    color: var(--blue-card-text);
+}
+
+.svg-fill-color {
+    stroke: var(--svg-fill-color);
+}
+
+.payment-card {
+    background-color: var(--payment-card);
+}
+
+@media (max-width: 768px) {
+    .mobile-card-blue {
+        background-color: var(--mobile-card-blue);
+        color: var(--text-color);
+    }
+
+    .mobile-blue-card-text {
+        color: var(--blue-card-text-mobile);
+    }
+}
+
+.voice-card-bg {
+    background-color: var(--voice-card-bg);
+}
+
+.text-button-text-color::hover {
+    color: var(--button-text-color);
+}
+
+.assistance-bg {
+    background-color: var(--assistance-bg);
+}
+.text-color {
+    color: var(--text-color)!important;
+}
+.checked-color {
+    color: var(--checked-color)!important;
+}
+input:-internal-autofill-selected input,
+input:-internal-autofill-selected textarea,
+input:-internal-autofill-selected .MuiSelect-select,
+.MuiFormControl-root input,
+.MuiFormControl-root textarea,
+.MuiFormControl-root .MuiSelect-select {
+  color: var(--text-color) !important;
+  background-color: var(--background-color) !important;
+}
+input:-internal-autofill-selected .Mui-focused .MuiOutlinedInput-notchedOutline,
+.MuiFormControl-root .Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: var(--text-color) !important;   
+}
+.MuiFormControl-root input {
+  color: var(--text-color) !important;
+  background-color: var(--background-color) !important;
+}
+.MuiFilledInput-root::after {
+    border-color: var(--text-color) !important;
+  }
+  input:-internal-autofill-selected input,
+input:-internal-autofill-selected textarea,
+input:-internal-autofill-selected .MuiSelect-select,
+.MuiFormControl-root input,
+.MuiFormControl-root textarea,
+.MuiFormControl-root .MuiSelect-select {
+  color: var(--text-color) !important;
+}
+input:-internal-autofill-selected .Mui-focused .MuiOutlinedInput-notchedOutline,
+.MuiFormControl-root .Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: var(--text-color) !important;
+}
+.css-1h98b6o-MuiButtonBase-root-MuiButton-root {
+    color: var(--text-color) !important;
+    border-color: var(--text-color) !important;
+}
+
+.star-color {
+    color: var(--star-color) !important;
+}
+.star-color-bg {
+    background-color: var(--star-color) !important;
+}
+.bg-color-alt {
+    background-color: var(--color-alt) !important;
+}
+.bar-color {
+    background-color: var(--caller-type-graph-new) !important;
+}
+.bar-color-text {
+    color: var(--caller-type-graph-new) !important;
+}
+

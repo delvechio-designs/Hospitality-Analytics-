@@ -1,0 +1,105 @@
+
+
+.dark-card {
+    background-color: var(--background-color);
+}
+.text-color {
+    color: var(--text-color);
+}
+.bg-color-header {
+    background-color: var(--bgColor-header);
+}
+.listSidebar {
+    width: 100%;
+    padding: 0px 20px;
+}
+.sidebar-text {
+    font-size: 16px!important;
+  }
+  
+  .custom-ui-icon {
+    background: #B5D7D1 !important;
+    border-radius: 7px !important;
+}
+  /* Hide the big sidebar on screens under 768px, show the bottom bar/drawer. */
+@media (max-width: 768px) {
+    .hidden-mobile {
+      display: none !important;
+    }
+    .mobile-sticky-bar,
+    .mobile-extra-icons {
+      display: flex !important;
+    }
+    .mobile-sticky-menu {
+      display: flex !important;
+      border-top-left-radius: 60px;
+      border-top-right-radius: 60px;
+      padding-top: 40px!important;
+      padding-bottom: 40px!important;
+      width: 100%!important;
+      box-shadow: 0 -6px 12px rgba(0,0,0,0.1);
+    }
+    .mobile-round {
+      border-top-left-radius: 60px;
+      border-top-right-radius: 60px;
+    }
+  }
+  /* Global Sidebar & Mobile Menu Fixes */
+.custom-ui-sidebar {
+  background-color: var(--payment-card);
+  min-height: 100vh;
+  width: 310px;
+  transition: width 0.3s ease-in-out;
+}
+
+/* Sidebar Collapsed */
+.custom-ui-sidebar.collapsed {
+  width: 100px;
+}
+
+/* Main Content Wrapper */
+.main-content-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  background-color: var(--payment-card);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Mobile Sticky Menu */
+.mobile-sticky-menu {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--payment-card);
+  box-shadow: 0 -6px 12px rgba(0,0,0,0.1);
+  height: 70px;
+  display: none;
+  justify-content: space-around;
+  align-items: center;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  z-index: 999;
+}
+
+/* Swipe-Up Drawer */
+.mobile-extra-icons {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: -250px; /* Initially hidden */
+  height: 120px;
+  background-color: var(--payment-card);
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+  transition: bottom 0.4s;
+  z-index: 1000;
+}
+
+/* When expanded */
+.mobile-extra-icons.expanded {
+  bottom: 70px;
+}
+

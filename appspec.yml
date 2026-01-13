@@ -1,0 +1,11 @@
+version: 0.0
+os: linux
+hooks:     
+  BeforeInstall:
+    - location: ec2-scripts/stop_app.sh
+      timeout: 1000
+      runas: root
+  ApplicationStart:
+    - location: ec2-scripts/start_app.sh
+      timeout: 1000
+      runas: root   

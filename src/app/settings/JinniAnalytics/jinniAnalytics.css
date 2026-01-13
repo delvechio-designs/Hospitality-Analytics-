@@ -1,0 +1,899 @@
+.main{
+    /* background-color: gray; */
+    background-color: var(--hot-main-color);
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.hostConsole {
+    /* color: var(--White-Color-02, #F9FAFA); */
+    color:white;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.3px;
+}
+
+.content-left-head-text2,
+.host-table-data,
+.host-reservations-text1,
+.host-reservations-text2,
+.hostnotification-left-data-right-text1,
+.hostnotification-left-data-right-text2,
+.host-bottom-text {
+    color: var(--text-color) !important;
+}
+
+.content-left-head-text1,
+.host-table-head span,
+.rightContent-first-head span,
+.rightContent-second-head span,
+.host-Upcoming-text1,
+.host-Upcoming-text2 {
+    color: var(--text-color) !important;
+}
+
+
+.leftContent-first,
+.leftContent-second,
+.rightContent-first,
+.rightContent-second {
+    flex-shrink: 0;
+    background-color: var(--background-color) !important;
+    border-radius: 12.797px;
+    box-shadow: -7.68px 7.68px 14.72px 0px var(--shadow-color) !important;
+    padding: 0px 10px 10px 0px;
+}
+
+
+.location {
+    color: #FFF;
+    font-size: 16.22px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 12.333px;
+}
+
+.locations {
+    color: #FFF;
+    font-size: 16.22px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 12.333px;
+}
+
+.head-location-content {
+    display: flex;
+    align-items: center;
+}
+
+.img-dropDown {
+    margin-left: 5px;
+}
+
+.content {
+    width: 100%;
+    gap: 20px;
+}
+
+.content-left {
+    width: 70%;
+    gap: 20px;
+
+}
+
+.leftContent-first {
+    flex-shrink: 0;
+    background-color: #25292D;
+    border-radius: 12.797px;
+    box-shadow: -7.68px 7.68px 14.72px 0px rgba(0, 0, 0, 0.85);
+    padding: 0px 10px 10px 0px;
+}
+
+.content-right {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.content-left-head {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px;
+    gap: 7px;
+}
+
+.content-left-head-text1 {
+    color: var(--Color-01, #EDE9E7);
+    font-size: 12.797px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 15.356px;
+    text-transform: capitalize;
+}
+
+.content-left-head-text2 {
+    color: #FFF;
+    font-size: 8.958px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 13.436px;
+}
+
+.host-map-main-left {
+    height: 450px;
+    overflow-y: auto;
+}
+
+.notification-main {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 40px 20px 40px;
+    padding: 10px;
+    border-bottom: 2px solid #313436;
+}
+
+.notification-left {
+    display: flex;
+    gap: 20px;
+}
+
+.notification-left-img {
+    padding-top: 6px;
+}
+
+.notification-left-data-right {}
+
+.notification-right {
+    display: flex;
+    /* border: 1px solid #EDE9E7; */
+    border: 1px solid var(--text-color);
+
+    width: 20%;
+    gap: 20px;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    height: 35px;
+    margin-top: 5px;
+}
+
+.notification-right span {
+    /* color: var(--Color-01, #EDE9E7); */
+    color: var(--text-color);
+
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.hostnotification-left-data-right-text1 {
+    color: var(--Color-01, #EDE9E7);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.hostnotification-left-data-right-text2 {
+    color: var(--Color-01, #EDE9E7);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.leftContent-second {
+    flex-shrink: 0;
+    background-color: #000000;
+    border-radius: 12.797px;
+    box-shadow: -7.68px 7.68px 14.72px 0px rgba(0, 0, 0, 0.85);
+    padding: 20px;
+
+}
+
+.host-table {}
+
+.host-table-head {}
+
+.host-table-head span {
+    color: var(--Color-01, #EDE9E7);
+    font-size: 16.122px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 13.747px;
+    text-transform: capitalize;
+}
+
+.host-table-head {
+    color: var(--Color-01, #EDE9E7);
+    font-size: 12.186px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 13.779px;
+    padding-bottom: 10px;
+}
+
+.host-table-data {
+    color: var(--White-Color-02, #F9FAFA);
+    text-align: center;
+    font-size: 12.186px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 13.779px;
+}
+
+.rightContent-first {
+    width: 100%;
+    border-radius: 12.797px;
+    /* background: var(--Color-00, #000);
+    box-shadow: -7.68px 7.678px 14.716px 0px rgba(0, 0, 0, 0.85); */
+    background: var(--secondary-background-color);
+    box-shadow: -7.68px 7.678px 14.716px 0px var(--shadow-color);
+    padding: 0px 10px 10px 0px;
+}
+
+.rightContent-first-head {
+    padding: 20px;
+}
+
+.rightContent-first-head span {
+    color: var(--Color-01, #EDE9E7);
+    font-size: 15.122px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 15.747px;
+    text-transform: capitalize;
+}
+
+.host-map-main-right-first {
+    height: 442px;
+    overflow-y: auto;
+}
+
+.host-reservations-main {
+    display: flex;
+    margin: 0px 10px 20px 10px;
+    padding: 10px;
+    border-bottom: 2px solid #313436;
+}
+
+.host-reservations-left {
+    display: flex;
+    gap: 20px;
+}
+
+.host-reservations-left-img {
+    padding-top: 6px;
+}
+
+.host-reservations-left-data-right {}
+
+.host-reservations-text1 {
+    color: var(--Color-01, #EDE9E7);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.host-reservations-text2 {
+    color: var(--Color-01, #EDE9E7);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+/* .host-map-main-right-second {
+    height: 246px;
+    overflow-y: auto;
+    background-color: red;
+}
+
+
+.rightContent-second {
+    width: 100%;
+    background-color: yellow;
+    border-radius: 12.797px;
+} */
+
+.rightContent-second {
+    width: 100%;
+    border-radius: 12.797px;
+    /* background: var(--Color-00, #000);
+    box-shadow: -7.68px 7.678px 14.716px 0px rgba(0, 0, 0, 0.85); */
+    background: var(--secondary-background-color);
+    box-shadow: -7.68px 7.678px 14.716px 0px var(--shadow-color);
+    padding: 0px 10px 10px 0px;
+}
+
+.rightContent-second-head {
+    padding: 20px 20px 10px 20px;
+}
+
+.rightContent-second-head span {
+    color: var(--Color-01, #EDE9E7);
+    font-size: 15.122px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 15.747px;
+    text-transform: capitalize;
+}
+
+.host-map-main-right-second {
+    height: 246px;
+    overflow-y: auto;
+}
+
+.host-Upcoming-main {
+    display: flex;
+    margin: 0px 10px 20px 10px;
+    padding: 10px;
+    border-bottom: 2px solid #313436;
+}
+
+.host-Upcoming-left {
+    display: flex;
+    gap: 20px;
+}
+
+.host-Upcoming-left-img {
+    padding-top: 6px;
+}
+
+.host-Upcoming-left-data-right {}
+
+.host-Upcoming-text1 {
+    color: var(--Color-01, #EDE9E7);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.host-Upcoming-text2 {
+    color: var(--Color-01, #EDE9E7);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+
+
+.host-bottom-text {
+    color: #FFF;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+
+
+.fish {
+    border-radius: 5px;
+    /* background: #FD6050; */
+    background: var(--primary-color);
+
+    color: #FFF;
+    text-align: center;
+    font-size: 9px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding: 4px 5px;
+    height: 18px;
+}
+
+.anniversary {
+    border-radius: 5px;
+    /* background: #CDCDCD; */
+    background: var(--secondary-color);
+
+    color: #000;
+    text-align: center;
+    font-size: 9px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding: 4px 5px;
+    height: 18px;
+
+}
+
+.specialRequest {
+    border-radius: 5px;
+    /* background: var(--Color-05, #FE8630); */
+    background: var(--special-color);
+
+    color: #000;
+    text-align: center;
+    font-size: 9px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding: 4px 5px;
+    height: 18px;
+
+}
+
+.vip {
+    border-radius: 5px;
+    /* background: #4CB32B; */
+    background: var(--vip-color);
+
+    color: #FFF;
+    text-align: center;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding: 2px 5px;
+    height: 18px;
+
+}
+
+.alertGM {
+    border-radius: 5px;
+    /* background: var(--Secondary-Button, #2E746E); */
+    background: var(--secondary-button-color);
+
+    color: #FFF;
+    text-align: center;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding: 2px 5px;
+    height: 18px;
+
+}
+
+/* hostDashboard.css */
+.MuiPagination-root {
+    padding-top: 10px;
+}
+
+.pagination-bar .MuiPaginationItem-root {
+    color: white;
+}
+
+.pagination-bar .Mui-selected {
+    color: white;
+}
+
+.pagination-bar .MuiPaginationItem-root:hover {
+    color: white;
+}
+
+.pagination-bar .MuiPaginationItem-root.Mui-selected {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+/* .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.hostConsole {
+    color: var(--host-primary-color) !important;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.3px;
+}
+
+.location {
+    color: var(--host-secondary-color) !important;
+    font-size: 16.22px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 12.333px;
+}
+
+.locations {
+    color: var(--host-secondary-color) !important;
+    font-size: 16.22px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 12.333px;
+}
+
+.head-location-content {
+    display: flex;
+    align-items: center;
+}
+
+.img-dropDown {
+    margin-left: 5px;
+}
+
+.content {
+    width: 100%;
+    gap: 20px;
+}
+
+.content-left {
+    width: 70%;
+    gap: 20px;
+
+}
+
+.leftContent-first {
+    flex-shrink: 0;
+    color: var(--host-error-color) !important;
+    color: var(--host-dark-background) !important;
+    border-radius: 12.797px;
+    box-shadow: -7.68px 7.68px 14.72px 0px rgba(0, 0, 0, 0.85);
+    padding: 0px 10px 10px 0px;
+}
+
+.content-right {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.content-left-head {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px;
+    gap: 7px;
+}
+
+.content-left-head-text1 {
+    color: var(--host-light-color) !important;
+    font-size: 12.797px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 15.356px;
+    text-transform: capitalize;
+}
+
+.content-left-head-text2 {
+    color: var(--host-secondary-color) !important;
+    font-size: 8.958px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 13.436px;
+}
+
+.host-map-main-left {
+    height: 450px;
+    overflow-y: auto;
+}
+
+.notification-main {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 40px 20px 40px;
+    padding: 10px;
+    color: var(--host-border-color) !important;
+}
+
+.notification-left {
+    display: flex;
+    gap: 20px;
+}
+
+.notification-left-img {
+    padding-top: 6px;
+}
+
+.notification-left-data-right {}
+
+.notification-right {
+    display: flex;
+    border: 1px solid #EDE9E7;
+    width: 20%;
+    gap: 20px;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    height: 35px;
+    margin-top: 5px;
+}
+
+.notification-right span {
+    color: var(--host-light-color) !important;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.hostnotification-left-data-right-text1 {
+    color: var(--host-light-color) !important;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.hostnotification-left-data-right-text2 {
+    color: var(--host-light-color) !important;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.leftContent-second {
+    flex-shrink: 0;
+    color: var(--host-black-background) !important;
+    border-radius: 12.797px;
+    box-shadow: -7.68px 7.68px 14.72px 0px rgba(0, 0, 0, 0.85);
+    padding: 20px;
+
+}
+
+.host-table {}
+
+.host-table-head {}
+
+.host-table-head span {
+    color: var(--host-light-color) !important;
+    font-size: 16.122px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 13.747px;
+    text-transform: capitalize;
+}
+
+.host-table-head {
+    color: var(--host-light-color) !important;
+    font-size: 12.186px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 13.779px;
+    padding-bottom: 10px;
+}
+
+.host-table-data {
+    color: var(--host-White-Color-02, #F9FAFA) !important;
+    text-align: center;
+    font-size: 12.186px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 13.779px;
+}
+
+.rightContent-first {
+    width: 100%;
+    border-radius: 12.797px;
+    color: var(--host-black-background) !important; 
+    box-shadow: -7.68px 7.678px 14.716px 0px rgba(0, 0, 0, 0.85);
+    padding: 0px 10px 10px 0px;
+}
+
+.rightContent-first-head {
+    padding: 20px;
+}
+
+.rightContent-first-head span {
+    color: var(--host-light-color) !important;
+    font-size: 15.122px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 15.747px;
+    text-transform: capitalize;
+}
+
+.host-map-main-right-first {
+    height: 442px;
+    overflow-y: auto;
+}
+
+.host-reservations-main {
+    display: flex;
+    margin: 0px 10px 20px 10px;
+    padding: 10px;
+    color: var(--host-border-color) !important;
+}
+
+.host-reservations-left {
+    display: flex;
+    gap: 20px;
+}
+
+.host-reservations-left-img {
+    padding-top: 6px;
+}
+
+.host-reservations-left-data-right {}
+
+.host-reservations-text1 {
+    color: var(--host-light-color) !important;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.host-reservations-text2 {
+    color: var(--host-light-color) !important;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.rightContent-second {
+    width: 100%;
+    border-radius: 12.797px;
+    color: var(--host-black-background) !important;
+    box-shadow: -7.68px 7.678px 14.716px 0px rgba(0, 0, 0, 0.85);
+    padding: 0px 10px 10px 0px;
+}
+
+.rightContent-second-head {
+    padding: 20px 20px 10px 20px;
+}
+
+.rightContent-second-head span {
+    color: var(--host-light-color) !important;
+    font-size: 15.122px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 15.747px;
+    text-transform: capitalize;
+}
+
+.host-map-main-right-second {
+    height: 246px;
+    overflow-y: auto;
+}
+
+.host-Upcoming-main {
+    display: flex;
+    margin: 0px 10px 20px 10px;
+    padding: 10px;
+    color: var(--host-border-color) !important;
+}
+
+.host-Upcoming-left {
+    display: flex;
+    gap: 20px;
+}
+
+.host-Upcoming-left-img {
+    padding-top: 6px;
+}
+
+.host-Upcoming-left-data-right {}
+
+.host-Upcoming-text1 {
+    color: var(--host-light-color) !important;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.host-Upcoming-text2 {
+    color: var(--host-light-color) !important;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+
+
+.host-bottom-text {
+    color: var(--host-secondary-color) !important;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+
+
+.fish {
+    border-radius: 5px;
+    background: #FD6050;
+    color: var(--host-secondary-color) !important;
+    text-align: center;
+    font-size: 9px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding: 4px 5px;
+    height: 18px;
+}
+
+.anniversary {
+    border-radius: 5px;
+    color: #000;
+    background: #CDCDCD;
+    text-align: center;
+    font-size: 9px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding: 4px 5px;
+    height: 18px;
+
+}
+
+.specialRequest {
+    border-radius: 5px;
+    background: var(--Color-05, #FE8630);
+    color: #000;
+    text-align: center;
+    font-size: 9px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding: 4px 5px;
+    height: 18px;
+
+}
+
+.vip {
+    border-radius: 5px;
+    background-color: #4CB32B;;
+    color: var(--host-secondary-color) !important;
+    text-align: center;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding: 2px 5px;
+    height: 18px;
+
+}
+
+.alertGM {
+    border-radius: 5px;
+    background: var(--Secondary-Button, #2E746E) !important;
+    color: var(--host-secondary-color) !important;
+    text-align: center;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding: 2px 5px;
+    height: 18px;
+
+}
+
+.MuiPagination-root {
+    padding-top: 10px;
+}
+
+.pagination-bar .MuiPaginationItem-root {
+    color: white;
+}
+
+.pagination-bar .Mui-selected {
+    color: white;
+}
+
+.pagination-bar .MuiPaginationItem-root:hover {
+    color: white;
+}
+
+.pagination-bar .MuiPaginationItem-root.Mui-selected {
+    background-color: rgba(255, 255, 255, 0.2);
+} */

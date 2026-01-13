@@ -1,0 +1,10 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+      "module": "esnext",
+      "jsx": "react-jsx",
+      "moduleResolution": "node"
+    },
+    "include": ["src/**/*"]
+  }
+  

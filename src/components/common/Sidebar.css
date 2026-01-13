@@ -1,0 +1,237 @@
+.dark-sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    min-height: calc(100vh - 90px);
+    border-top-left-radius: 60px;
+    background-color: var(--hot-main-color) !important;
+    position: relative;
+}
+
+
+
+/* .dark-sidebar1 {
+    width: 100%;
+    background-color: var(--hot-main-color) !important;
+} */
+
+.settingSidebar {
+    height: 100%;
+    /* background-color: #F4F4F4; */
+    position: absolute;
+    left: 20%;
+    right: 0;
+    top: 0;
+    overflow: hidden;
+}
+
+.groupSeetingList {
+    padding: 0px !important;
+    margin-top: 30px !important;
+}
+
+/* .groupSeetingListContent {
+    padding: 0 !important;
+    background-color: #F4F4F4 !important;
+} */
+
+
+/* Hover effect class */
+.hovered-item:hover {
+    background-color: #ffb2a4; /* Coral hover color */
+  }
+  
+  .MuiButtonBase-root.MuiListItem-root.MuiListItem-gutters.MuiListItem-padding.MuiListItem-button.button-text-color.bg-primary-n.button-text-color.py-0.border-bottom.listSidebar.css-ropvez-MuiButtonBase-root-MuiListItem-root{
+    background: #B5D7D1 !important;
+    border-radius: 7px !important;
+    padding-left: 21px !important;
+  }
+
+  .MuiButtonBase-root.MuiListItem-root.MuiListItem-gutters.MuiListItem-padding.MuiListItem-button.bg-primary-n.text-color.py-0.border-bottom.listSidebar.css-ropvez-MuiButtonBase-root-MuiListItem-root{
+    background: #B5D7D1 !important;
+
+  }
+
+.custom-ui-sidebar .MuiListItem-root.bg-primary-n {
+    background: #B5D7D1 !important;
+    border-radius: 7px !important;
+    padding-left: 21px !important;
+}
+
+.clicked-item {
+    background-color: rgb(181, 215, 209);
+    margin: 0px 50px 0px 20px;
+    border-radius: 8px;
+    padding-left: 10px;
+}
+
+
+.custom-ui-sidebar .MuiListItem-root:not(.bg-primary-n) {
+    background-color: transparent !important;
+}
+
+.text-size-10px {
+    font-size: 10px !important;
+}
+.text-default-size {
+    font-size: inherit;
+}
+.svg-fill-color{
+    stroke: var(--svg-fill-color)!important;
+}
+/* Add this to your existing CSS file */
+.svg-fill-color.active {
+    stroke: #292D32 !important;
+}
+
+.dark-mode .svg-fill-color.active {
+    stroke: #FFFFFF !important;
+}
+.css-iqdqk-MuiTypography-root {
+    font-size: 13px !important;
+    font-weight: 300 !important;
+    color: #201F1F !important;
+}
+
+.css-3epavg {
+    font-size: 13px !important;
+    font-weight: 300 !important;
+    color: #201F1F !important;
+}
+
+.clicked-item {
+    background-color: rgb(181, 215, 209);
+    margin: 0px 50px 0px 20px;
+    border-radius: 3px;
+    padding-left: 10px;
+}
+
+/* CSS class for hover effect */
+.list-item-hover:hover {
+    background-color: #ffb2a4; /* Coral hover color */
+}
+
+
+/* ___________ */
+
+
+.custom-ui-sidebar {
+    height: 100vh;
+    transition: width 0.3s ease; /* Smooth width transition */
+    
+    overflow: hidden;
+}
+
+.custom-ui-sidebar.expanded {
+    width: 100%; /* Expanded width of the sidebar */
+    transition: width 0.3s ease;
+}
+
+.custom-ui-sidebar.collapsed {
+    width: 100%; /* Collapsed width */
+}
+
+.custom-ui-sidebar .listSidebar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.custom-ui-sidebar.collapsed .listSidebar span {
+    display: none; /* Hide text when collapsed */
+
+}
+
+.icon-container {
+    position: relative;
+    width: 20px;
+    height: 20px;
+}
+
+.collapse-icon,
+.expand-icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.hidden {
+    opacity: 0;
+    transform: rotate(180deg);
+}
+
+.visible {
+    opacity: 1;
+    transform: rotate(0deg);
+}
+
+.custom-ui-sidebar .listSidebar img {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    justify-content: center;
+}
+
+.custom-ui-sidebar .MuiListItem-root {
+    width: 100%;
+}
+
+ListItem:hover {
+background-color:#ffb2a4!important;
+}
+
+
+.mobile-sticky-menu {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .mobile-sticky-menu {
+        display: flex;
+        background-color: white;
+        box-shadow: 0px -5px 10px rgba(0, 0, 0, 0.3);
+        padding: 10px;
+        justify-content: space-evenly;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        box-sizing: border-box;
+    }
+
+    .menu-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+        cursor: pointer;
+    }
+
+    .menu-item:hover {
+        background-color: rgb(181, 215, 209);
+        border-radius: 10px;
+    }
+
+    .menu-item:active {
+        background-color: rgb(181, 215, 209);
+        border-radius: 10px;
+    }
+
+    /* Hide the desktop sidebar */
+    .custom-ui-sidebar {
+        display: none;
+    }
+
+
+
+    /* Prevent horizontal overflow */
+    html, body {
+        overflow-x: hidden;
+    }
+}
+  

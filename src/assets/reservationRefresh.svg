@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="37" height="35" viewBox="0 0 37 35" fill="none">
+    <rect width="37" height="35" rx="5" fill="#FBC02D" fill-opacity="0.2"/>
+    <path d="M31.8297 7.19873H31.4136V7.61485H31.8297V7.19873Z" stroke="#FBC02D" stroke-width="1.02" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M26.42 10.4899H26.0039V10.906H26.42V10.4899Z" stroke="#FBC02D" stroke-width="1.02" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M32 9.07129C32 9.72384 31.792 10.3575 31.4137 10.8776C31.0354 11.4072 30.4963 11.795 29.8721 11.9936C29.2574 12.1922 28.5859 12.1922 27.9712 11.9936C27.3565 11.795 26.8174 11.3978 26.4297 10.8776" stroke="#FBC02D" stroke-width="1.02" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M25.8433 9.07125C25.8433 8.4187 26.0513 7.78506 26.4296 7.26491C26.8079 6.74476 27.347 6.34755 27.9711 6.14895C28.5859 5.95035 29.2573 5.95035 29.8721 6.14895C30.4868 6.34755 31.0258 6.74476 31.4136 7.26491" stroke="#FBC02D" stroke-width="1.02" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M25.9663 11.9084V10.4331H27.4416" stroke="#FBC02D" stroke-width="1.02" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M31.8772 6.24353V7.71886H30.4019" stroke="#FBC02D" stroke-width="1.02" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M15.1472 17.4221H12.3101" stroke="#FBC02D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M18.457 11.7478V25.9337" stroke="#FBC02D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M14.4379 14.585H12.3101" stroke="#FBC02D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M27.9145 14.3579V22.3872C27.9145 23.2951 27.1769 24.1462 26.269 24.2597L25.9569 24.2975C23.8952 24.5718 20.7176 25.6215 18.9018 26.624C18.6559 26.7659 18.2492 26.7659 17.9939 26.624L17.956 26.6051C16.1402 25.6121 12.9721 24.5718 10.9198 24.2975L10.6456 24.2597C9.73767 24.1462 9 23.2951 9 22.3872V10.9628C9 9.83737 9.91735 8.98621 11.0428 9.08079C13.0288 9.24156 16.0362 10.244 17.7196 11.2938L17.956 11.4356C18.2303 11.6059 18.6842 11.6059 18.9585 11.4356L19.1193 11.3316C20.2541 10.6223 21.9943 9.92248 23.6115 9.49691" stroke="#FBC02D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>

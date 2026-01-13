@@ -1,0 +1,236 @@
+// @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap');
+// @import url('https://fonts.googleapis.com/css2?family=Monrope:wght@100;200;300;400;500;600;700&display=swap');
+@font-face {
+    font-family: 'JinniRope';
+    src: url('../../public/font/vertopal.com_JinniRope-Regular.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+  }
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'react-date-range/dist/styles.css'; // main css file
+@import 'react-date-range/dist/theme/default.css'; // theme css file
+@import '@wojtekmaj/react-daterange-picker/dist/DateRangePicker.css';
+@import 'react-calendar/dist/Calendar.css';
+@import './custom_theme.scss';
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+
+
+body {
+    margin: 0px;
+}
+
+:root {
+    --primary-color: #2d6bcf;
+    --secondary-color: #2d6bcf;
+}
+
+button {
+    text-transform: none !important;
+}
+.bg-cards {
+    background-color: $phone-bg-color !important;
+}
+.f-small {
+    font-size: small !important;
+}
+
+.bg-gredient {
+    background: radial-gradient(rgb(210, 241, 223), rgb(211, 215, 250), rgb(186, 216, 244)) 0% 0%/400% 400%;
+}
+
+.bg-primary-n {
+    background-color: var(--primary-color) !important;
+}
+
+.bg-gredient:before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    opacity: .3;
+    background: radial-gradient(rgb(210, 241, 223), rgb(211, 215, 250), rgb(186, 216, 244)) 0% 0%/400% 400%;
+    animation: 15s ease 0s infinite normal none running _ngcontent-ng-c1281862737_gradient;
+    z-index: -1;
+}
+
+.font-primary {
+    color: var(--primary-color) !important;
+}
+
+.stick-top {
+    top: 0px;
+    position: sticky;
+    background-color: white;
+    z-index: 1;
+}
+
+.stick-bottom {
+    bottom: 0px;
+    left: 0px;
+    position: sticky;
+    background-color: white;
+    z-index: 1;
+}
+
+.MuiTablePagination-root p {
+    margin: 0px;
+}
+
+button.MuiButton-colorInherit {
+    background-color: transparent;
+}
+
+.menuButton {
+    backdrop-filter: brightness(0.8);
+    max-width: 40px !important;
+    min-width: 40px !important;
+    font-weight: bold !important;
+    color: #ffffff !important;
+}
+
+.card-fix-width {
+    min-width: 350px;
+    width: 40vw;
+}
+
+.react-daterange-picker__wrapper {
+    background: rgba(0, 0, 0, 0.06);
+    border: 0px !important;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    display: flex;
+    flex-grow: 1;
+    flex-shrink: 0;
+    align-items: center;
+    height: 56px;
+    border-bottom: 1px solid gray !important;
+}
+
+.react-daterange-picker__inputGroup__input {
+    background-color: unset !important;
+    outline: none !important;
+}
+
+.react-daterange-picker__calendar {
+    z-index: 999 !important;
+    font-family: 'Monrope', sans-serif;
+    // font-family: "Poppins", sans-serif;
+}
+
+.react-calendar * {
+    font-family: 'Monrope', sans-serif;
+    // font-family: "Poppins", sans-serif !important;
+}
+
+
+
+.react-calendar__tile--now:not(.react-calendar__tile--active, .react-calendar__tile--hasActive) {
+    background-color: unset;
+    color: var(--primary-color) !important;
+}
+
+.react-calendar__tile--active,
+.react-calendar__tile--hasActive {
+    background-color: var(--primary-color) !important;
+    color: #ffffff !important;
+}
+
+.react-daterange-picker__button:enabled:hover .react-daterange-picker__button__icon,
+.react-daterange-picker__button:enabled:focus .react-daterange-picker__button__icon {
+    stroke: var(--primary-color) !important;
+}
+
+.react-calendar__month-view__days__day--weekend {
+    color: unset !important;
+}
+
+.line-broken-tooltip {
+    white-space: pre-line;
+}
+
+abbr {
+    cursor: default !important;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1);
+}
+
+.card .card-body {
+    padding: 15px;
+}
+
+// Global scrollbar styles
+
+::-webkit-scrollbar {
+    width: 7.5px;
+    border: none;
+    border-radius: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: $track-color;
+    padding: 2px;
+    border-radius: 10px;
+    border: none;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: $thumb-color;
+    border-radius: 10px;
+    border: none;
+  }
+  
+  ::-webkit-scrollbar:horizontal {
+    height: 10px;
+  }
+  
+  .contentScroll::-webkit-scrollbar {
+    width: 7.5px;
+    border: none;
+    position: relative;
+    right: 10px;
+  }
+  
+  .contentScroll::-webkit-scrollbar-track {
+    background-color: $track-color !important;
+    border: none;
+    position: relative;
+    right: 10px;
+    width: 5px;
+  }
+
+.shadow-xl {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+
+
+
+
+
+
+
+.text-color{
+    color: var(--text-color) !important;
+}
+.payment-card{
+    color: var(--payment-card) !important;
+}
+.secondary-text{
+    color: var(--secondary-text) !important;
+}
+
+.button-text-color{
+    color: var(--button-text-color) !important;
+}
+
+.alternate-text-color{
+    color: var(--alternate-text-color) !important;
+}

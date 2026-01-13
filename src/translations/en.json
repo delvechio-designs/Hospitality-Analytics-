@@ -1,0 +1,15 @@
+
+{
+   "updatepasswordTitle": "Update Password",
+   "resetpasswordTitle": "Reset Password",
+    "OldpasswordTitle": "Old Password",
+    "newpasswordTitle": "New Password",
+    "confirmpasswordTitle": "Confirm Password",
+    "updateTitle": "Update",
+    "validationTitle": "*Password must be at least 8 characters long and include lowercase, uppercase, and numbers.",
+    "new Password is required": "Password is required",
+    "Old password is required": "Old password is required",
+    "Confirm password is required": "Confirm password is required",
+    "New password and confirm password does not match": "New password and confirm password does not match",
+    "Old password should not contain space": "Old password should not contain space"
+}

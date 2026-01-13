@@ -1,0 +1,15 @@
+
+{
+    "updatepasswordTitle": "Modifier le mot de passe",
+    "OldpasswordTitle": "Ancien mot de passe",
+    "newpasswordTitle": "Nouveau mot de passe",
+    "newpasswordMessage":"Le mot de passe est",
+    "confirmpasswordTitle": "Confirmer le mot de passe",
+    "updateTitle": "Mise à jour",
+    "validationTitle": "*Le mot de passe doit comporter au moins 8 caractères et inclure des minuscules, des majuscules et des chiffres.",
+    "New password is required": "Le nouveau mot de passe est requis",
+    "Old password is required": "L'ancien mot de passe est requis",
+    "Confirm password is required": "Confirmer le mot de passe est requis",
+    "New password and confirm password does not match": "Le nouveau mot de passe et la confirmation ne correspondent pas",
+    "Old password should not contain space": "L'ancien mot de passe ne doit pas contenir d'espace"
+}

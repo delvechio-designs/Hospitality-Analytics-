@@ -1,0 +1,2838 @@
+{
+  "tables": [
+    {
+      "name": "Tenant",
+      "columns": [
+        "ID",
+        "Name",
+        "email",
+        "customization",
+        "mfa_enabled"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": false,
+      "crud_delete_enabled": false,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "Name": {
+          "name": "Name",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Name",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "email": {
+          "name": "email",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "email",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "customization": {
+          "name": "customization",
+          "data_type": "string",
+          "required": false,
+          "display": false,
+          "options": {},
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "customization",
+          "default": "",
+          "static": null,
+          "filterable": false
+        },
+        "mfa_enabled": {
+          "name": "mfa_enabled",
+          "data_type": "boolean",
+          "required": false,
+          "display": true,
+          "options": {},
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "mfa_enabled",
+          "default": "",
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Tenant",
+      "type": 2,
+      "tenant": true,
+      "member": false,
+      "sort_column": null,
+      "sort_type": null,
+      "role": false,
+      "preview_type": null,
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "Role",
+      "columns": [
+        "ID",
+        "Name"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "Name": {
+          "name": "Name",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Name",
+          "default": null,
+          "static": null,
+          "filterable": true
+        }
+      },
+      "display_name": "Role",
+      "type": 3,
+      "tenant": false,
+      "member": false,
+      "sort_column": null,
+      "sort_type": null,
+      "role": true,
+      "preview_type": null,
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "User",
+      "columns": [
+        "ID",
+        "TenantID",
+        "FirstName",
+        "LastName",
+        "Name",
+        "Email",
+        "Password",
+        "RoleID",
+        "Active",
+        "CreatedOn",
+        "UpdatedOn",
+        "customization",
+        "provider_id",
+        "skip_invite_email",
+        "joined",
+        "otp",
+        "otp_timestamp"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "TenantID": {
+          "name": "TenantID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Tenant",
+            "column": "ID",
+            "display": "Tenant"
+          },
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "TenantID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "FirstName": {
+          "name": "FirstName",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "First Name",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "LastName": {
+          "name": "LastName",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Last Name",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Name": {
+          "name": "Name",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Name",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Email": {
+          "name": "Email",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Email",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Password": {
+          "name": "Password",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Password",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "RoleID": {
+          "name": "RoleID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Role",
+            "column": "ID",
+            "display": "Name"
+          },
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Role",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Active": {
+          "name": "Active",
+          "data_type": "boolean",
+          "required": true,
+          "display": true,
+          "options": {
+            "default": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Active",
+          "default": 1,
+          "static": null,
+          "filterable": true
+        },
+        "CreatedOn": {
+          "name": "CreatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Created On",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "UpdatedOn": {
+          "name": "UpdatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Updated On",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "customization": {
+          "name": "customization",
+          "data_type": "string",
+          "required": false,
+          "display": false,
+          "options": {},
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "customization",
+          "default": "",
+          "static": null,
+          "filterable": false
+        },
+        "provider_id": {
+          "name": "provider_id",
+          "data_type": "string",
+          "required": false,
+          "display": false,
+          "options": {},
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "provider_id",
+          "default": "",
+          "static": null,
+          "filterable": true
+        },
+        "skip_invite_email": {
+          "name": "skip_invite_email",
+          "data_type": "boolean",
+          "required": false,
+          "display": true,
+          "options": {},
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "skip_invite_email",
+          "default": "",
+          "static": null,
+          "filterable": false
+        },
+        "joined": {
+          "name": "joined",
+          "data_type": "boolean",
+          "required": false,
+          "display": true,
+          "options": {},
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "joined",
+          "default": "",
+          "static": null,
+          "filterable": false
+        },
+        "otp": {
+          "name": "otp",
+          "data_type": "integer",
+          "required": false,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "otp",
+          "default": "",
+          "static": null,
+          "filterable": false
+        },
+        "otp_timestamp": {
+          "name": "otp_timestamp",
+          "data_type": "integer",
+          "required": false,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "otp_timestamp",
+          "default": "",
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Users",
+      "type": 2,
+      "tenant": false,
+      "member": true,
+      "sort_column": "Name",
+      "sort_type": "asc",
+      "role": false,
+      "preview_type": null,
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "Location",
+      "columns": [
+        "ID",
+        "TenantID",
+        "Name",
+        "Address",
+        "Phone",
+        "Settings",
+        "CreatedOn",
+        "UpdatedOn"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "TenantID": {
+          "name": "TenantID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Tenant",
+            "column": "ID",
+            "display": "Tenant"
+          },
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Tenant",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "Name": {
+          "name": "Name",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 200
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Name",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Address": {
+          "name": "Address",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 200
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Address",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Phone": {
+          "name": "Phone",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Phone",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Settings": {
+          "name": "Settings",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 2000
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Settings",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "CreatedOn": {
+          "name": "CreatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "CreatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "UpdatedOn": {
+          "name": "UpdatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "UpdatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Locations",
+      "type": 2,
+      "tenant": false,
+      "member": false,
+      "sort_column": "Name",
+      "sort_type": "asc",
+      "role": false,
+      "preview_type": null,
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "Unit",
+      "columns": [
+        "ID",
+        "TenantID",
+        "LocationID",
+        "Name",
+        "Seats",
+        "MAC",
+        "Description",
+        "CreatedOn",
+        "UpdatedOn"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "TenantID": {
+          "name": "TenantID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Tenant",
+            "column": "ID",
+            "display": "Tenant"
+          },
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Tenant",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "LocationID": {
+          "name": "LocationID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Location",
+            "column": "ID",
+            "display": "Name"
+          },
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Location",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Name": {
+          "name": "Name",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Name",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Seats": {
+          "name": "Seats",
+          "data_type": "integer",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Seats",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "MAC": {
+          "name": "MAC",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "MAC",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Description": {
+          "name": "Description",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 500
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Description",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "CreatedOn": {
+          "name": "CreatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "CreatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "UpdatedOn": {
+          "name": "UpdatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "UpdatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Units",
+      "type": 2,
+      "tenant": false,
+      "member": false,
+      "sort_column": "Name",
+      "sort_type": "asc",
+      "role": false,
+      "preview_type": "page",
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "Venue",
+      "columns": [
+        "ID",
+        "TenantID",
+        "LocationID",
+        "Name",
+        "Description",
+        "CreatedOn",
+        "UpdatedOn"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "TenantID": {
+          "name": "TenantID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Tenant",
+            "column": "ID",
+            "display": "Tenant"
+          },
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Tenant",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "LocationID": {
+          "name": "LocationID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Location",
+            "column": "ID",
+            "display": "Name"
+          },
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Location",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Name": {
+          "name": "Name",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 200
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Name",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Description": {
+          "name": "Description",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 200
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Description",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "CreatedOn": {
+          "name": "CreatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "CreatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "UpdatedOn": {
+          "name": "UpdatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "UpdatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Venues",
+      "type": 2,
+      "tenant": false,
+      "member": false,
+      "sort_column": "Name",
+      "sort_type": "asc",
+      "role": false,
+      "preview_type": null,
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "Schedule",
+      "columns": [
+        "ID",
+        "TenantID",
+        "LocationID",
+        "StartTime",
+        "EndTime",
+        "CreatedOn",
+        "UpdatedOn"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "TenantID": {
+          "name": "TenantID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Tenant",
+            "column": "ID",
+            "display": "Tenant"
+          },
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Tenant",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "LocationID": {
+          "name": "LocationID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Location",
+            "column": "ID",
+            "display": "Name"
+          },
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Location",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "StartTime": {
+          "name": "StartTime",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "StartTime",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "EndTime": {
+          "name": "EndTime",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "EndTime",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "CreatedOn": {
+          "name": "CreatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "CreatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "UpdatedOn": {
+          "name": "UpdatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "UpdatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Schedules",
+      "type": 2,
+      "tenant": false,
+      "member": false,
+      "sort_column": "EndTime",
+      "sort_type": "asc",
+      "role": false,
+      "preview_type": null,
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "AgentProfile",
+      "columns": [
+        "ID",
+        "TenantID",
+        "Name",
+        "Description",
+        "SystemPrompt",
+        "InitialContext",
+        "AdditionalSettings",
+        "CreatedOn",
+        "UpdatedOn"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "TenantID": {
+          "name": "TenantID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Tenant",
+            "column": "ID",
+            "display": "Tenant"
+          },
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Tenant",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "Name": {
+          "name": "Name",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 200
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Name",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Description": {
+          "name": "Description",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 2000
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Description",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "SystemPrompt": {
+          "name": "SystemPrompt",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 2000
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "SystemPrompt",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "InitialContext": {
+          "name": "InitialContext",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 2000
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "InitialContext",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "AdditionalSettings": {
+          "name": "AdditionalSettings",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 2000
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "AdditionalSettings",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "CreatedOn": {
+          "name": "CreatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "CreatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "UpdatedOn": {
+          "name": "UpdatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "UpdatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Agent Profiles",
+      "type": 2,
+      "tenant": false,
+      "member": false,
+      "sort_column": "Name",
+      "sort_type": "asc",
+      "role": false,
+      "preview_type": "page",
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "Conversation",
+      "columns": [
+        "ID",
+        "TenantID",
+        "AgentID",
+        "CustomerID",
+        "StartTime",
+        "EndTime",
+        "FullConversation",
+        "CreatedOn",
+        "UpdatedOn"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "TenantID": {
+          "name": "TenantID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Tenant",
+            "column": "ID",
+            "display": "Tenant"
+          },
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Tenant",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "AgentID": {
+          "name": "AgentID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "AgentProfile",
+            "column": "ID",
+            "display": "Name"
+          },
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "AgentID",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "CustomerID": {
+          "name": "CustomerID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Customer",
+            "column": "ID",
+            "display": "Name"
+          },
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Customer",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "StartTime": {
+          "name": "StartTime",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "StartTime",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "EndTime": {
+          "name": "EndTime",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "EndTime",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "FullConversation": {
+          "name": "FullConversation",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 2000
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "FullConversation",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "CreatedOn": {
+          "name": "CreatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "CreatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "UpdatedOn": {
+          "name": "UpdatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "UpdatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Conversations",
+      "type": 1,
+      "tenant": false,
+      "member": false,
+      "sort_column": "CreatedOn",
+      "sort_type": "desc",
+      "role": false,
+      "preview_type": "page",
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "Order",
+      "columns": [
+        "ID",
+        "TenantID",
+        "CustomerID",
+        "Items",
+        "TotalAmount",
+        "Status",
+        "CreatedOn",
+        "UpdatedOn"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "TenantID": {
+          "name": "TenantID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Tenant",
+            "column": "ID",
+            "display": "Tenant"
+          },
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Tenant",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "CustomerID": {
+          "name": "CustomerID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Customer",
+            "column": "ID",
+            "display": "Name"
+          },
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Customer",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Items": {
+          "name": "Items",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 2000
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Items",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "TotalAmount": {
+          "name": "TotalAmount",
+          "data_type": "number",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 2
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "TotalAmount",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "Status": {
+          "name": "Status",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 50
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Status",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "CreatedOn": {
+          "name": "CreatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "CreatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "UpdatedOn": {
+          "name": "UpdatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "UpdatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Orders",
+      "type": 1,
+      "tenant": false,
+      "member": false,
+      "sort_column": "CreatedOn",
+      "sort_type": "desc",
+      "role": false,
+      "preview_type": null,
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "Cart",
+      "columns": [
+        "ID",
+        "TenantID",
+        "CustomerID",
+        "Items",
+        "TotalAmount",
+        "CreatedOn",
+        "UpdatedOn"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "TenantID": {
+          "name": "TenantID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Tenant",
+            "column": "ID",
+            "display": "Tenant"
+          },
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Tenant",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "CustomerID": {
+          "name": "CustomerID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Customer",
+            "column": "ID",
+            "display": "Name"
+          },
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Customer",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Items": {
+          "name": "Items",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 2000
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Items",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "TotalAmount": {
+          "name": "TotalAmount",
+          "data_type": "number",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 2
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "TotalAmount",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "CreatedOn": {
+          "name": "CreatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "CreatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "UpdatedOn": {
+          "name": "UpdatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "UpdatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Carts",
+      "type": 1,
+      "tenant": false,
+      "member": false,
+      "sort_column": "CreatedOn",
+      "sort_type": "desc",
+      "role": false,
+      "preview_type": null,
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "Customer",
+      "columns": [
+        "ID",
+        "TenantID",
+        "Name",
+        "Email",
+        "Phone",
+        "CreatedOn",
+        "UpdatedOn"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "TenantID": {
+          "name": "TenantID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Tenant",
+            "column": "ID",
+            "display": "Tenant"
+          },
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Tenant",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "Name": {
+          "name": "Name",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Name",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Email": {
+          "name": "Email",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 100
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Email",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Phone": {
+          "name": "Phone",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 50
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Phone",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "CreatedOn": {
+          "name": "CreatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "CreatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "UpdatedOn": {
+          "name": "UpdatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "UpdatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Customers",
+      "type": 1,
+      "tenant": false,
+      "member": false,
+      "sort_column": "Name",
+      "sort_type": "asc",
+      "role": false,
+      "preview_type": null,
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "SupportTicket",
+      "columns": [
+        "ID",
+        "TenantID",
+        "CustomerID",
+        "Message",
+        "Status",
+        "CreatedOn",
+        "UpdatedOn"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "TenantID": {
+          "name": "TenantID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Tenant",
+            "column": "ID",
+            "display": "Tenant"
+          },
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Tenant",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "CustomerID": {
+          "name": "CustomerID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Customer",
+            "column": "ID",
+            "display": "Name"
+          },
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Customer",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "Message": {
+          "name": "Message",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 2000
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Message",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "Status": {
+          "name": "Status",
+          "data_type": "string",
+          "required": true,
+          "display": true,
+          "options": {
+            "max_length": 50
+          },
+          "reference": {},
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Status",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "CreatedOn": {
+          "name": "CreatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "CreatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "UpdatedOn": {
+          "name": "UpdatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "UpdatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Support Tickets",
+      "type": 1,
+      "tenant": false,
+      "member": false,
+      "sort_column": "CreatedOn",
+      "sort_type": "desc",
+      "role": false,
+      "preview_type": "page",
+      "parent": null,
+      "virtual_group": null
+    },
+    {
+      "name": "Reservation",
+      "columns": [
+        "ID",
+        "TenantID",
+        "LocationID",
+        "VenueID",
+        "CustomerID",
+        "StartTime",
+        "EndTime",
+        "CreatedOn",
+        "UpdatedOn"
+      ],
+      "crud_get_enabled": true,
+      "crud_post_enabled": true,
+      "crud_delete_enabled": true,
+      "crud_soft_delete_enabled": false,
+      "crud_put_enabled": true,
+      "external_fields": {
+        "ID": {
+          "name": "ID",
+          "data_type": "guid",
+          "required": true,
+          "display": false,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": true,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "ID",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "TenantID": {
+          "name": "TenantID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Tenant",
+            "column": "ID",
+            "display": "Tenant"
+          },
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "Tenant",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "LocationID": {
+          "name": "LocationID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Location",
+            "column": "ID",
+            "display": "Name"
+          },
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Location",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "VenueID": {
+          "name": "VenueID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Venue",
+            "column": "ID",
+            "display": "Name"
+          },
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Venue",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "CustomerID": {
+          "name": "CustomerID",
+          "data_type": "guid",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {
+            "table": "Customer",
+            "column": "ID",
+            "display": "Name"
+          },
+          "primary": false,
+          "session": false,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": true,
+          "display_name": "Customer",
+          "default": null,
+          "static": null,
+          "filterable": true
+        },
+        "StartTime": {
+          "name": "StartTime",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "StartTime",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "EndTime": {
+          "name": "EndTime",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "EndTime",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "CreatedOn": {
+          "name": "CreatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "CreatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        },
+        "UpdatedOn": {
+          "name": "UpdatedOn",
+          "data_type": "datetime",
+          "required": true,
+          "display": true,
+          "options": {
+            "decimals": 0
+          },
+          "reference": {},
+          "primary": false,
+          "session": true,
+          "session_label": null,
+          "soft_delete": {
+            "configured": false
+          },
+          "alterable": false,
+          "display_name": "UpdatedOn",
+          "default": null,
+          "static": null,
+          "filterable": false
+        }
+      },
+      "display_name": "Reservations",
+      "type": 1,
+      "tenant": false,
+      "member": false,
+      "sort_column": "CreatedOn",
+      "sort_type": "desc",
+      "role": false,
+      "preview_type": null,
+      "parent": null,
+      "virtual_group": null
+    }
+  ]
+}

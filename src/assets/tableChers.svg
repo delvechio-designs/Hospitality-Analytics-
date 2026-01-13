@@ -1,0 +1,18 @@
+<svg width="31" height="30" viewBox="0 0 27 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="26.7129" height="25.269" rx="5" fill="#007B3E" fill-opacity="0.2"/>
+    <foreignObject x="2.5" y="2" width="22" height="22">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10.7248 3.6437L12.0311 2.19995" stroke="#007B3E" stroke-miterlimit="10" stroke-linecap="round"/>
+            <path d="M5.22482 2.19995L6.53107 3.6437" stroke="#007B3E" stroke-miterlimit="10" stroke-linecap="round"/>
+            <path d="M2.68107 5.98127C2.57795 5.98127 2.47482 6.0844 2.47482 6.18752C2.54357 7.7344 3.0592 17.1875 5.56857 16.9469C8.07795 16.7063 8.2842 7.66565 8.31857 6.15315C8.31857 6.05002 8.21545 5.9469 8.11232 5.9469L2.68107 5.98127Z" stroke="#007B3E" stroke-miterlimit="10" stroke-linecap="round"/>
+            <path d="M5.49985 17.1875V19.25" stroke="#007B3E" stroke-miterlimit="10" stroke-linecap="round"/>
+            <path d="M3.36859 20.625C3.36859 19.6969 4.26234 19.25 5.39672 19.25C6.53109 19.25 7.42484 19.6969 7.42484 20.625H3.36859Z" stroke="#007B3E" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3.0936 11H7.9061" stroke="#007B3E" stroke-miterlimit="10"/>
+            <path d="M13.5435 4.33126C13.6467 4.26251 13.7842 4.33126 13.8185 4.43439C14.4717 5.84376 18.4592 14.4375 16.1217 15.4C13.7842 16.3625 9.38416 8.45626 8.66229 7.15001C8.59354 7.04689 8.66229 6.90939 8.76541 6.87501L13.5435 4.33126Z" stroke="#007B3E" stroke-miterlimit="10" stroke-linecap="round"/>
+            <path d="M16.2936 15.6406L17.153 17.2563" stroke="#007B3E" stroke-miterlimit="10" stroke-linecap="round"/>
+            <path d="M19.7654 17.6C19.3529 16.775 18.3217 16.8094 17.3592 17.325C16.3623 17.8406 15.7779 18.6656 16.2248 19.4906L19.7654 17.6Z" stroke="#007B3E" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10.6561 10.3125H16.1561" stroke="#007B3E" stroke-miterlimit="10"/>
+            <path d="M8.5936 1.375V3.4375" stroke="#007B3E" stroke-miterlimit="10" stroke-linecap="round"/>
+        </svg>
+    </foreignObject>
+</svg>

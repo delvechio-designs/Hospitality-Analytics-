@@ -1,0 +1,19 @@
+/* body.dark-mode,
+.dark-mode body {
+  --text-color: #ffffff;
+}
+
+body.dark-mode *:not(.bg-primary-n):not(.MuiButton-contained):not(.MuiButton-containedPrimary),
+.dark-mode body *:not(.bg-primary-n):not(.MuiButton-contained):not(.MuiButton-containedPrimary) {
+  color: var(--text-color) !important;
+}
+
+body.dark-mode #users-section,
+.dark-mode body #users-section {
+  color: var(--text-color) !important;
+}
+
+body.dark-mode #users-section *,
+.dark-mode body #users-section * {
+  color: var(--text-color) !important;
+} */

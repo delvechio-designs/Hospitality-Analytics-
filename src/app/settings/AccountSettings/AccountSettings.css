@@ -1,0 +1,36 @@
+.accountSetting-form-heading {
+    color: #3D475C;
+    /* font-family: Manrope; */
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 16.093px;
+    letter-spacing: 0.411px;
+}
+
+.text {
+    color: #3D475C;
+    /* font-family: Manrope; */
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16.94px;
+    letter-spacing: 0.359px;
+}
+
+
+button.bg-\[\#F8F9FA\].text-\[\#9499A1\].p-2.text-xs.rounded.font-family span {
+    font-size: 20px;
+    font-weight: 900!important;
+    align-items: center!important;
+    display: flex!important;
+    justify-content: center!important;
+    text-align: center!important;
+    max-width: 40px!important;
+    height: 30px;
+    width: 100%!important;
+margin-top: -10px;
+}
+.bg-\[\#EDE9E7\].text-\[\#2B3E50\].px-2.py-1.text-xs.rounded.font-family, .bg-\[\#FFB2A4\].text-\[\#2B3E50\].p-2.text-xs.rounded.font-family{
+    padding:0px 20px!important;
+}

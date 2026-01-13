@@ -1,0 +1,764 @@
+@font-face {
+    font-family: 'JinniRope';
+    src: url('../../public/font/vertopal.com_JinniRope-ExtraLight.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'JinniRope';
+    src: url('../../public/font/vertopal.com_JinniRope-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'JinniRope';
+    src: url('../../public/font/vertopal.com_JinniRope-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'JinniRope';
+    src: url('../../public/font/vertopal.com_JinniRope-Semibold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'JinniRope';
+    src: url('../../public/font/vertopal.com_JinniRope-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'JinniRope';
+    src: url('../../public/font/vertopal.com_JinniRope-ExtraBold.woff') format('woff');
+    font-weight: 800;
+    font-style: normal;
+}
+
+// Ensure the dark theme is activated
+$dark-theme: false;
+
+:root {
+    --primary-color: #2B3E50;
+    --secondary-color: #2B3E50;
+    --profile-color: #2E746E;
+    --secondary-profile-color: #ffffff;
+    --dynamic-bg-color: #B5D7D1;
+    --secondary-dynamic-bg-color: #000000;
+    --bookings: #007B3E; // Dark green for light mode
+}
+
+[data-theme='darkMode'] {
+    --bookings: #B9D1C4; // Light green for dark mode
+}
+
+
+
+$bgSide: #F5F2F8 !default;
+$sideText: #2C2C2E !default;
+$bgSideActive: #EBE5F1 !default;
+$phone-bg-color: transparent !default;
+$payment-card: #ffffff !default;
+$track-color: #DBDADA !default;
+$thumb-color: #737373 !default;
+$graph-color: #2C3E50 !default;
+$modal-input-bg: #FFFFFF !default;
+$muiTrack: #D6C7E3;
+$sideTextActive: #2a2a2a !default;
+$dynamic-bg-color: var(--dynamic-bg-color) !default;
+$bg: #FFFFFF !default;
+$bgModal: #FFFFFF !default;
+$profileColor: var(--secondary-profile-color) !default;
+$mainColor: var(--secondary-color) !default;
+$mainColorText: var(--primary-color) !default;
+$pill-color-location: #B5D7D1 !default;
+$pill-color-location-text: #2E746E !default;
+$text: #2C3E50 !default;
+$secondary-text: #737373 !default;
+$button-text-color: #2C3E50 !default;
+$alternate-text-color: #FFFFFF !default;
+$input-custom-bg: #FFFFFF !default;
+$textDarkChange: #212529bf !default;
+$text-color: #2C3E50 !default;
+$textTableHead: #838589 !default;
+$textTableCol: #838589 !default;
+$bgAlternateTable: #F5F6F6 !default;
+$profileMenuBG: #2B3E50 !default;
+$profileMenuHover: #B5D7D1 !default;
+$dropdownSelectedCircle: #D6C7E3 !default;
+$lableColor: #95979D !default;
+$fieldBorder: #D9DADC !default;
+$logoUrl: url('/images/logo_light.svg') !default;
+$bookings: #007B3E !default;
+$search-icon: #2C3E50 !default;
+$tooltip-color: #2C3E50 !default;
+
+@if $dark-theme {
+    $bgSide: #020617;
+    $sideText: #FFFFFF;
+    $track-color: #171717;
+    $thumb-color: #737373;
+    $modal-input-bg: #a7a7a7;
+    $pill-color-location: #2E746E;
+    $pill-color-location-text: #B5D7D1;
+    $bgSideActive: #B5D7D1;
+    $phone-bg-color: #d1eedf;
+    $graph-color: #B5D7D1;
+    $muiTrack: #1E293B;
+    $sideTextActive: #FFFFFF;
+    $input-custom-bg: #EFEFEF;
+    $text-color: #2C3E50 !default;
+    $payment-card: #000000;
+    $dynamic-bg-color: var(--secondary-dynamic-bg-color);
+    $profileColor: var(--profile-color);
+    $bg: #0f172a;
+    $bgModal: #22232b;
+    $mainColor: var(--secondary-color);
+    $mainColorText: var(--primary-color);
+    $text: #FFFFFF;
+    $alternate-text-color: #FFFFFF;
+    $secondary-text: #FFFFFF;
+    $button-text-color: #2C3E50;
+    $textDarkChange: #64748B;
+    $textTableHead: #FFFFFF;
+    $textTableCol: #94A3B8;
+    $bgAlternateTable: #1E293B;
+    $profileMenuBG: #1E293B;
+    $profileMenuHover: #475569;
+    $dropdownSelectedCircle: #0F172A12;
+    $lableColor: #64748B;
+    $fieldBorder: #334155;
+    $logoUrl: url('/images/logo_dark.svg');
+    $bookings: #B9D1C4;
+    $search-icon: #FFFFFF;
+    $tooltip-color: #B5D7D1;
+}
+
+.bg-dynamic {
+    background-color: var(--dynamic-bg-color) !important;
+}
+
+body {
+    margin: 0;
+    // font-family: 'Roboto', sans-serif;
+    font-family: 'JinniRope', sans-serif;
+    background-color: $bg !important;
+    color: $text !important;
+}
+
+
+
+p,
+div,
+span,
+label,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+button,
+th,
+td,
+textarea,
+select,
+input,
+li {
+    font-family: 'JinniRope', sans-serif;
+    // font-family: 'Roboto', sans-serif !important;
+    color: $text;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: bold !important;
+}
+
+iframe {
+    background-color: white !important;
+}
+
+
+
+.profile-color {
+    color: var(--profile-color) !important;
+}
+
+
+
+.MuiTablePagination-root {
+    background-color: $bg !important;
+    color: $text !important;
+    border-top: 1px solid #ECECED;
+
+    svg {
+        fill: $text !important;
+    }
+}
+
+.MuiDivider-withChildren::after,
+.MuiDivider-withChildren::before {
+    border-top: 1px solid #ECECED !important;
+}
+
+.MuiDialog-container div:not(.active-lang),
+.MuiPaper-root.MuiGrid-root {
+    background-color: $bgModal !important;
+    color: $text !important;
+
+    :not(.MuiIconButton-colorError, .MuiIconButton-colorPrimary, .MuiButton-containedPrimary span, .Mui-checked)>svg {
+        fill: $text !important;
+    }
+}
+
+p.text-muted {
+    color: $textDarkChange !important;
+}
+
+.card:not(.custom-card) {
+    background-color: $bg !important;
+    color: $text !important;
+    border-color: $bgSideActive !important;
+}
+
+.bg-cards {
+    background-color: $phone-bg-color !important;
+}
+
+.custom-card,
+.react-daterange-picker__calendar {
+    background-color: $bgSide !important;
+    color: $text !important;
+
+    .title,
+    .sub-title {
+        color: $text !important;
+    }
+
+    &.Free-Plan {
+        .custom-radio {
+            background-color: $bgSide !important;
+        }
+    }
+
+    .MuiTypography-root,
+    .MuiChip-filled,
+    p {
+        background-color: $bgSide;
+        color: $text !important;
+    }
+
+    .MuiSwitch-track {
+        background-color: $muiTrack !important;
+        opacity: 1 !important;
+    }
+
+    .css-jsexje-MuiSwitch-thumb {
+        background-color: $mainColorText !important;
+    }
+
+    :not(.MuiIconButton-colorError, .MuiIconButton-colorPrimary, .MuiButton-containedPrimary span, .Mui-checked)>svg {
+        fill: $text !important;
+    }
+}
+
+.MuiTableSortLabel-root.Mui-active,
+.MuiTableSortLabel-root:hover,
+.breadcrumb-item+.breadcrumb-item::before {
+    color: $text !important;
+}
+
+.react-calendar {
+    background-color: $bg !important;
+    color: $text !important;
+
+    button {
+        color: $text !important;
+    }
+
+    button:hover,
+    .react-calendar__tile--hover {
+        background-color: $bgSide !important;
+        color: $text !important;
+    }
+
+    svg {
+        fill: $text !important
+    }
+
+    .react-calendar__tile--hasActive,
+    .react-calendar__tile--hasActive:enabled:hover,
+    .react-calendar__tile--hasActive:enabled:focus,
+    .react-calendar__tile--active {
+        background-color: $mainColorText !important;
+        color: #FFFFFF !important;
+    }
+}
+
+.react-calendar__tile {
+    color: $text !important;
+}
+
+.react-calendar__tile--active,
+.react-calendar__tile--hasActive {
+    background-color: $mainColorText !important;
+}
+
+.MuiFilledInput-root::after {
+    border-color: $mainColorText !important;
+}
+
+.MuiIconButton-colorPrimary svg {
+    fill: $mainColor !important;
+}
+
+.input-custom-bg {
+    background-color: $input-custom-bg !important;
+    color: $text-color !important;
+}
+
+//Intent colors
+.intent-bg-reservation {
+    background-color: #B5D7D1;
+}
+
+.intent-bg-information {
+    background-color: #FFF0B3;
+}
+
+.intent-bg-complaint {
+    background-color: #FFCCCB;
+}
+
+.intent-bg-feedback {
+    background-color: #E6E6FA;
+}
+
+.intent-bg-default {
+    background-color: #F0F0F0;
+}
+
+.react-daterange-picker__wrapper,
+.MuiFilledInput-root::before {
+    border-color: $bgSideActive !important;
+}
+
+.react-daterange-picker__wrapper button svg,
+.icon-default svg {
+    fill: $text !important;
+}
+
+.react-daterange-picker__clear-button svg {
+    stroke: $text !important;
+}
+
+input:-internal-autofill-selected,
+.MuiFormControl-root {
+    background-color: $bg !important;
+    color: $text !important;
+
+    svg {
+        fill: $text !important;
+    }
+
+    ::placeholder,
+    label:not(.Mui-error) {
+        color: $lableColor !important;
+    }
+
+    input,
+    textarea,
+    .MuiSelect-select {
+        color: $text !important;
+    }
+
+    .Mui-focused .MuiOutlinedInput-notchedOutline {
+        border-color: $mainColorText !important;
+    }
+
+    .MuiOutlinedInput-notchedOutline {
+        border-color: $fieldBorder !important;
+    }
+
+    label.Mui-focused:not(.Mui-error) {
+        color: $mainColorText !important;
+    }
+}
+
+
+
+.custom-ui-sidebar {
+    border-color: $bg !important;
+    min-height: calc(100vh - 70px);
+    padding: 12px 6px !important;
+
+    .MuiList-root {
+        padding: 0px !important;
+    }
+
+    .MuiListItemIcon-root {
+        min-width: 30px;
+    }
+
+    .MuiListItem-root:not(.bg-primary-n) {
+        // background: $bgSide;
+        background: white;
+        color: $sideText !important;
+        padding: 12px 16px !important;
+        border: 0px !important;
+
+
+    }
+
+    .MuiListItem-root.bg-primary-n {
+        background: $bgSideActive !important;
+        color: $sideTextActive !important;
+        padding: 12px 16px !important;
+        border: 0px !important;
+        border-radius: 100px;
+
+
+    }
+
+    .MuiListItem-root.bg-grey {
+        background: $bgSide !important;
+        color: $sideText !important;
+    }
+}
+
+.table-container {
+    box-shadow: none !important;
+    background-color: $bg !important;
+    color: $text !important;
+    padding-top: 8px;
+    border-top: 1px solid $fieldBorder;
+    border-radius: 0px !important;
+
+    .text-muted {
+        color: $textTableCol !important;
+    }
+
+    table,
+    thead,
+    thead th {
+        background-color: $bg !important;
+        border: 0px !important;
+        color: $textTableHead !important;
+
+        span:not(.badge) {
+            color: $textTableHead !important;
+        }
+    }
+
+    tbody tr td {
+        border: 0px !important;
+        line-height: 20px;
+        font-size: 14px;
+        font-weight: 400;
+        color: $textTableCol;
+        padding: 14px;
+    }
+
+    td:not(.action-col),
+    th:not(.action-col) {
+        max-width: 300px;
+        min-width: 180px;
+        word-wrap: break-word;
+    }
+
+    tbody tr.bg-selected-row,
+    tbody tr.bg-selected-row td {
+        background-color: $profileMenuHover !important;
+    }
+
+    tbody tr td:nth-child(1) {
+        border: 0px !important;
+        line-height: 20px;
+        font-size: 14px;
+        font-weight: 600;
+        color: $text !important;
+    }
+
+    tbody tr:nth-child(2n-1) {
+        background-color: $bgAlternateTable !important;
+    }
+}
+
+.bg-primary-n,
+.MuiButton-contained.MuiButton-containedPrimary {
+    background-color: $mainColor !important;
+    font-weight: bold !important;
+}
+
+.MuiPickersDay-root.Mui-selected,
+.MuiPickersDay-root.Mui-selected:hover {
+    background-color: $mainColorText !important;
+    font-weight: bold !important;
+}
+
+.MuiTabs-indicator {
+    background-color: $mainColorText !important;
+    color: #FFFFFF;
+}
+
+.MuiAppBar-root.MuiAppBar-colorPrimary {
+    // background-color: $bgSide !important;
+    background-color: #EDE9E7 !important;
+    color: $text !important;
+    // border-bottom: 1px solid $fieldBorder;
+}
+
+.MuiButton-contained.MuiButton-colorInherit {
+    background-color: #F5F2F8 !important;
+    font-weight: bold !important;
+    color: $mainColor !important;
+}
+
+.MuiButton-contained.button-custom {
+    border-radius: 100px !important;
+    box-shadow: none !important;
+}
+
+.MuiButton-contained.default-btn {
+    background-color: $bg !important;
+    color: $text !important;
+    border: 1px solid #D9DADC !important;
+
+    svg {
+        fill: $text !important;
+    }
+}
+
+.MuiPickersLayout-root {
+    background-color: $bg !important;
+    color: $text !important;
+
+    .MuiTypography-root,
+    .MuiButtonBase-root {
+        color: $text !important;
+    }
+
+    svg {
+        fill: $text !important;
+    }
+}
+
+.Mui-checked svg {
+    fill: var(--checked-color) !important;
+}
+
+.MuiTab-textColorPrimary.Mui-selected {
+    color: $mainColorText !important;
+    text-decoration-color: $mainColorText !important;
+}
+
+.MuiLink-root,
+.breadcrumb-item>a,
+.font-primary {
+    color: $mainColorText !important;
+    text-decoration-color: $mainColorText !important;
+}
+
+.MuiTab-textColorPrimary {
+    color: $text !important;
+}
+
+.custom-header-menu .MuiMenu-paper {
+    max-width: (200px);
+    padding: 7px 0px 7px 0px;
+    border-radius: 8px;
+    background-color: $profileMenuBG !important;
+
+    button {
+        color: $text !important;
+    }
+}
+
+.custom-header-menu .MuiMenu-paper {
+    max-width: (200px);
+    padding: 7px 0px 7px 0px;
+    border-radius: 8px;
+    background-color: $profileMenuBG !important;
+
+    li {
+        color: $text !important;
+    }
+
+    li:hover {
+        background-color: $profileMenuHover !important;
+    }
+}
+
+:not(.custom-header-menu) .MuiMenu-paper {
+    max-width: (200px);
+    padding: 7px 0px 7px 0px;
+    border-radius: 8px;
+    background-color: $profileMenuBG !important;
+
+    li {
+        color: $text !important;
+        height: 48px !important;
+        overflow: hidden;
+    }
+
+    li:hover {
+        background-color: $profileMenuHover !important;
+    }
+
+    li.Mui-selected {
+        background-color: $profileMenuHover !important;
+
+        &::after {
+            content: '';
+            display: inline-block;
+            width: (100px);
+            height: (100px);
+            position: relative;
+            top: 20px;
+            left: 30px;
+            border-radius: 50px;
+            background-color: $dropdownSelectedCircle;
+        }
+    }
+}
+
+.MuiMenuItem-root {
+    svg {
+        fill: $text !important;
+    }
+}
+
+.font-primary.subscribe-plan {
+    color: $mainColorText !important;
+    border-color: $fieldBorder !important;
+}
+
+.logo-show-container {
+    width: 236px;
+    height: 36px;
+    margin-bottom: 56px;
+    background-image: $logoUrl;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.logo-small {
+    width: 164px !important;
+    height: 25px !important;
+}
+
+.boolean-badge {
+    background-color: $profileMenuHover;
+    color: $text;
+    border-radius: 5px;
+    line-height: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 6px 8px;
+    width: fit-content;
+}
+
+.boolean-badge.disabled {
+    opacity: 0.3;
+}
+
+.active-lang {
+    background-color: $bgSideActive !important;
+    color: $text !important;
+}
+
+.rdrDateRangePickerWrapper,
+.rdrDateRangePickerWrapper>div {
+    background-color: $bgSide !important;
+    color: $text !important;
+
+    .rdrDayNumber,
+    .rdrDayNumber span {
+        color: $text !important;
+    }
+
+    .rdrMonthName,
+    .rdrWeekDay,
+    .rdrMonthAndYearPickers select,
+    .rdrStaticRanges button,
+    .rdrDateDisplayWrapper {
+        background-color: $bgSide !important;
+        color: $textTableHead !important;
+    }
+
+    .rdrDateInput {
+        background-color: $bg !important;
+        color: $textTableHead !important;
+    }
+
+    .rdrStaticRanges button:hover {
+        background-color: $bg !important;
+
+        .rdrStaticRangeLabel {
+            background-color: $bg !important;
+        }
+    }
+
+    .rdrDefinedRangesWrapper .rdrStaticRangeSelected,
+    .rdrInRange,
+    .rdrStartEdge,
+    .rdrEndEdge,
+    .rdrDayStartPreview,
+    .rdrDayEndPreview,
+    .rdrDayInPreview {
+        color: $mainColorText !important;
+    }
+
+    .rdrDayToday .rdrDayNumber span:after {
+        background: $mainColorText !important;
+    }
+}
+
+.MuiDialog-root .MuiModal-backdrop {
+    backdrop-filter: blur(0.5px);
+    background-color: transparent;
+}
+
+//responsive header
+// @media screen and (max-width: 768px) {
+//     .responsive-header {
+//         display: flex !important;
+//         flex-direction: column !important;
+//         gap: 10px !important;
+//         padding: 10px !important;
+//     }
+
+//     .responsive-search {
+//         margin-top: 10px !important;
+//         width: 95% !important;
+//     }
+// }
+.modal-input-bg {
+    background-color: var(--modal-input-bg);
+}
+
+.pill-color-location {
+    background-color: var(--pill-color-location) !important;
+}
+
+.pill-color-location-text {
+    color: var(--pill-color-location-text) !important;
+}
+
+.search-icon {
+    stroke: var(--search-icon);
+}
+
+.search-icon-svg {
+    stroke: var(--search-icon);
+}

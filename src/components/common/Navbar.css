@@ -1,0 +1,127 @@
+.dark-sidebar1 {
+    width: 100%;
+    margin: 0px;
+    background-color: white !important;
+}
+
+.dark-sidebar-gray {
+    background-color: var(--bgColor-header) !important;
+    
+}
+ 
+.text-Color span {
+    color: #000000 !important;
+}
+
+.text-Color::placeholder {
+    color: #838384 !important;
+}
+ #basic-button{
+    cursor: pointer;
+    border-radius: 100px !important;
+    padding: 18px 30px;
+}
+.d-flex.gap-3.align-items-center {
+    padding: 0px 1em 0px 20px!important;
+    margin-left: 4em;
+}
+responsive-search {
+    border-radius: 16px!important;
+}
+svg.MuiSvgIcon-root.MuiSvgIcon-fontSizeMedium.css-i4bv87-MuiSvgIcon-root {
+    font-size: 1.5em!important;
+    color: var(--text-color)!important;
+}
+.d-flex.align-items-center.dark-sidebar1 {
+    border-radius: 5px;
+}
+button.MuiButtonBase-root.MuiButton-root.MuiButton-text.MuiButton-textInherit.MuiButton-sizeMedium.MuiButton-textSizeMedium.MuiButton-colorInherit.MuiButton-root.MuiButton-text.MuiButton-textInherit.MuiButton-sizeMedium.MuiButton-textSizeMedium.MuiButton-colorInherit.css-1j23ekh-MuiButtonBase-root-MuiButton-root {
+    font-size: 1.4em;
+    color: #3D475C!important;
+}
+.svg-fill-color{
+    stroke: var(--svg-fill-color);
+}
+.svg-fill-fill{
+    fill: var(--svg-fill-color);
+}
+/* Navbar.css */
+
+/* Default styles remain as-is */
+
+/* Navbar.css */
+
+/* Default styles remain as-is */
+
+/* Navbar.css */
+
+/* Default styles remain as-is */
+
+@media (max-width: 600px) {
+  /* Row 1 for mobile */
+  .mobile-row-1 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      padding: 10px;
+  }
+
+  .logo-container {
+      flex: 1;
+  }
+
+  .user-info-container {
+      flex: 1;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 10px;
+  }
+
+  /* Row 2 for mobile */
+  .mobile-row-2 {
+      width: 100%;
+      padding: 10px;
+  }
+
+  .responsive-search {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+  }
+
+  .form-control {
+      width: 100%;
+      padding: 5px;
+  }
+
+.mobile-rounded {
+  border-radius: 100%!important;
+}
+
+  /* Hide desktop menu for mobile */
+  .desktop-menu {
+      display: none;
+  }
+
+  /* Ensure mobile menu is shown only on mobile */
+  .mobile-nav {
+      display: block;
+  }
+}
+
+/* For desktop, hide the mobile menu */
+@media (min-width: 601px) {
+  .mobile-nav {
+      display: none;
+  }
+  .desktop-menu {
+    display: flex;
+  }
+}
+
+.green-color{
+  color: var(--green-color) !important;
+}

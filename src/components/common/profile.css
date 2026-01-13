@@ -1,0 +1,10 @@
+.dark-card {
+    background-color: var(--background-color);
+}
+.Mui-checked svg {
+    fill: var(--checked-color);
+}
+.mobile-round {
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+}

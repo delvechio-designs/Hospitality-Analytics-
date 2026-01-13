@@ -1,0 +1,17 @@
+{
+"updatepasswordTitle": "Ажурирајте лозинку",
+"OldpasswordTitle": "стара шифра",
+"oldpasswordMessage":"Staro geslo je",
+"newpasswordTitle": "Нова лозинка",
+"newpasswordMessage":"Geslo je",
+"confirmpasswordTitle": "Потврди лозинку",
+"confirmpasswordMessage":"Potrdite geslo je",
+"updateTitle": "ажурирање",
+"validationTitle": "*Лозинка мора да има најмање 8 знакова и да садржи мала, велика слова и бројеве.",
+"validationMessage":"*Prepričajte se, da sta polji za geslo in potrditev gesla enaki.",
+"New password is required": "Geslo je obvezno",
+"Old password is required": "Staro geslo je obvezno",
+"Confirm password is required": "Potrdite geslo je obvezno",
+"New password and confirm password does not match": "Novo geslo in potrditev gesla se ne ujemata",
+"Old password should not contain space": "Staro geslo ne sme vsebovati presledkov"
+}

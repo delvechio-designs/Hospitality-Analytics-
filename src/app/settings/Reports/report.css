@@ -1,0 +1,66 @@
+.apexcharts-title-text {
+    display: none;
+}
+
+.apexcharts-toolbar {
+    display: none !important;
+}
+
+.apx-legend-position-top {
+    display: none !important;
+}
+
+@media (max-width: 767px) {
+    .mobile-dashboard {
+        border-top-left-radius: 50px !important;
+        padding-bottom: 6em !important;
+    }
+
+    .mobile-button {
+        display: none !important;
+    }
+    .desktop-padding-2{
+        padding-left: 20px!important;
+        padding-right: 20px!important;
+        gap: 12px!important;
+    }
+    .module-width{
+        width: 100%;
+    }
+}
+.desktop-padding-2{
+    padding-left: 36px;
+    padding-right: 36px;
+    gap: 24px;
+}
+.module-width{
+    width: 28%;
+}
+
+.apexcharts-tooltip-text-y-value {
+    color: var(--text-color) !important;
+}
+
+.apexcharts-tooltip-text-y-label {
+    color: var(--text-color) !important;
+}
+
+.apexcharts-tooltip.apexcharts-theme-light .apexcharts-tooltip-title {
+    background: #eceff1;
+    border-bottom: 1px solid #ddd;
+    color: var(--alternate-text-color) !important;
+}
+
+
+.apexcharts-tooltip.apexcharts-theme-dark {
+    color: black !important;
+    background: white !important;
+    padding: 10px;
+}
+
+.apexcharts-datalabel, .apexcharts-datalabel-label, .apexcharts-datalabel-value, .apexcharts-datalabels, .apexcharts-pie-label{
+    display: none !important;
+}
+.apexcharts-tooltip-text {
+    color: var(--alternate-text-color) !important;
+}
